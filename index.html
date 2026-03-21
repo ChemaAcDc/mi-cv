@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV - José María Chiquito García</title>
+
+    <meta
+      property="og:title"
+      content="Portafolio - José María Chiquito García"
+    />
+    <meta
+      property="og:description"
+      content="Desarrollador Web y estudiante de ITICS. Creador de Angels Store POS."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="stylesheet" href="assets/Styles.css"/>
+    <link rel="icon" type="image/x-icon" href="assets/Images/Icono.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="header-actions">
+      <button id="toggle-theme">
+        <i class="fa-solid fa-circle-half-stroke"></i> Cambiar Tema
+      </button>
+      <button onclick="window.print()">
+        <i class="fa-solid fa-file-pdf"></i> Descargar PDF
+      </button>
+    </div>
+
+    <header>
+      <h1>José María Chiquito García</h1>
+      <h2>Desarrollador Web | Estudiante de ITICS</h2>
+      <p>
+        <i class="fa-solid fa-location-dot"></i> Morelia, Michoacán |
+        <a href="mailto:chiquitojosemari@gmail.com" id="correo-link">
+          <i class="fa-solid fa-envelope"></i> Enviar Correo
+        </a>
+        |
+        <a href="tel:+524431885208" id="telefono-link">
+          <i class="fa-solid fa-phone"></i> Llamar
+        </a>
+        |
+        <a href="https://github.com/ChemaAcDc" target="_blank">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h3><i class="fa-solid fa-user-tie"></i> Perfil Profesional</h3>
+        <p>
+          Estudiante de Ingeniería en TIC en el Tecnológico de Morelia. Enfocado
+          en el desarrollo de soluciones funcionales como sistemas POS y paneles
+          administrativos, con experiencia en integración de bases de datos en
+          tiempo real.
+        </p>
+      </section>
+
+      <section>
+        <h3><i class="fa-solid fa-laptop-code"></i> Proyectos Destacados</h3>
+        <ul>
+          <li>
+            <strong>Angels Store (Admin & POS):</strong> Sistema integral con
+            Firebase Firestore, escaneo de códigos de barras y gestión de
+            inventario en tiempo real.
+          </li>
+          <li>
+            <strong>Prayse:</strong> Plataforma web orientada a la búsqueda del
+            primer empleo.
+          </li>
+          <li>
+            <strong>Seña Fácil:</strong> Proyecto de aplicación móvil para la
+            enseñanza de lengua de señas.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h3><i class="fa-solid fa-gears"></i> Habilidades</h3>
+        <ul>
+          <li>
+            <strong>Técnicas:</strong> JavaScript (ES6+), Python, HTML5, CSS3,
+            SQL, Django, Flutter, Firebase, Git, Figma.
+          </li>
+          <li>
+            <strong>Blandas (Soft Skills):</strong> Resolución de problemas
+            complejos, comunicación efectiva con clientes, autogestión de
+            proyectos y trabajo en equipo.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h3><i class="fa-solid fa-graduation-cap"></i> Educación</h3>
+        <ul>
+          <li>
+            <strong>Ingeniería en TIC:</strong> Tecnológico de Morelia (En
+            curso).
+          </li>
+          <li><strong>Técnico Físico-Matemático:</strong> CETIS No. 120.</li>
+        </ul>
+      </section>
+
+      <div id="info-adicional" class="hidden">
+        <section>
+          <h3><i class="fa-solid fa-star"></i> Otros Intereses</h3>
+          <p>
+            Entusiasta de la cultura JDM, el rock (AC/DC, Starset) y los
+            videojuegos competitivos. Siempre buscando aprender nuevas
+            tecnologías de ciberseguridad y optimización web.
+          </p>
+        </section>
+      </div>
+
+      <button id="mostrar-ocultar">Ver más información</button>
+    </main>
+
+    <footer>
+      <p>© 2026 - José María Chiquito García</p>
+    </footer>
+
+    <script src="assets/scripts.js"></script>
+  </body>
+</html>

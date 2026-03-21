@@ -1,0 +1,245 @@
+:root {
+  --primary-color: #4a90a4;
+  --secondary-color: #f8fafc;
+  --text-color: #222;
+  --accent-color: #2d6a7b;
+  --border-radius: 12px;
+  --shadow: 0 2px 16px rgba(74, 144, 164, 0.08);
+  --background: #eaf3f7;
+}
+
+body {
+  margin: 40px auto;
+  max-width: 800px;
+  background: var(--background);
+  color: var(--text-color);
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  box-shadow: var(--shadow);
+  border-radius: var(--border-radius);
+  padding: 32px 24px;
+  transition: background 0.3s;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: flex-end; /* Alinea los botones a la derecha */
+  gap: 12px; /* Espacio entre botones */
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 0.2em;
+  letter-spacing: 1px;
+  font-weight: 700;
+  text-shadow: 0 1px 0 #fff, 0 2px 8px rgba(74,144,164,0.06);
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: var(--accent-color);
+  margin-top: 0;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+h3 {
+  color: var(--primary-color);
+  border-left: 5px solid var(--primary-color);
+  padding-left: 12px;
+  margin-top: 2em;
+  margin-bottom: 0.7em;
+  font-size: 1.2rem;
+  background: #e3eef2;
+  border-radius: 6px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+ul {
+  padding-left: 1.5em;
+  margin-top: 0.3em;
+  margin-bottom: 1em;
+}
+
+li {
+  margin-bottom: 0.4em;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: color 0.2s, background 0.2s;
+  border-radius: 4px;
+  padding: 1px 3px;
+}
+a:hover, a:focus {
+  color: #fff;
+  background: var(--primary-color);
+  outline: none;
+}
+
+section {
+  background: var(--secondary-color);
+  border-radius: var(--border-radius);
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 6px rgba(74,144,164,0.04);
+  transition: box-shadow 0.2s;
+}
+
+section:hover {
+  box-shadow: 0 4px 18px rgba(74,144,164,0.10);
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #888;
+  font-size: 0.95em;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 0;
+    padding: 12px 4px;
+    max-width: 100%;
+    border-radius: 0;
+  }
+  section {
+    padding: 12px 8px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.1rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+}
+
+@media print {
+  .header-actions, #mostrar-ocultar {
+    display: none !important;
+  }
+  body {
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+button {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex; /* Para alinear icono y texto */
+  align-items: center;
+  gap: 8px; /* Espacio entre el icono y el texto */
+  box-shadow: var(--shadow);
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+button:hover,
+button:focus {
+  background: var(--accent-color);
+  box-shadow: 0 4px 16px rgba(74, 144, 164, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Reset general para que los botones usen flex (por los iconos) */
+#toggle-theme, #mostrar-ocultar {
+  float: none;
+  display: flex;
+  align-items: center;
+}
+
+/* El botón de abajo necesita su propio margen para centrarse */
+#mostrar-ocultar {
+  margin: 24px auto;
+}
+
+/* Tema oscuro (puedes activarlo con una clase en body desde JS) */
+body.dark-theme {
+  --primary-color: #1e88e5;
+  --secondary-color: #23272f;
+  --text-color: #e0e6ed;
+  --accent-color: #90caf9;
+  --background: #181a20;
+}
+
+body.dark-theme {
+  background: var(--background);
+  color: var(--text-color);
+}
+
+body.dark-theme header {
+  background: transparent;
+}
+
+body.dark-theme section {
+  background: var(--secondary-color);
+  box-shadow: 0 2px 12px rgba(30,136,229,0.08);
+}
+
+body.dark-theme h1 {
+  color: var(--primary-color);
+  text-shadow: 0 2px 8px rgba(30,136,229,0.10);
+}
+
+body.dark-theme h2 {
+  color: var(--accent-color);
+  opacity: 0.9;
+}
+
+body.dark-theme h3 {
+  color: var(--primary-color);
+  background: #20232a;
+  border-left: 5px solid var(--primary-color);
+}
+
+body.dark-theme a {
+  color: var(--accent-color);
+  background: transparent;
+}
+body.dark-theme a:hover,
+body.dark-theme a:focus {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+body.dark-theme button {
+  background: var(--primary-color);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(30,136,229,0.10);
+}
+body.dark-theme button:hover,
+body.dark-theme button:focus {
+  background: #1565c0;
+  color: #fff;
+}
+
+body.dark-theme footer {
+  color: #8a99b5;
+  opacity: 0.7;
+}
+
+/* Clase para ocultar elementos de forma limpia */
+.hidden {
+  display: none !important;
+}
