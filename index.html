@@ -1,132 +1,117 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CV - José María Chiquito García</title>
-
-    <meta
-      property="og:title"
-      content="Portafolio - José María Chiquito García"
-    />
-    <meta
-      property="og:description"
-      content="Desarrollador Web y estudiante de ITICS. Creador de Angels Store POS."
-    />
-    <meta property="og:type" content="website" />
-
-    <link rel="stylesheet" href="assets/Styles.css"/>
-    <link rel="icon" type="image/x-icon" href="assets/Images/Icono.png">
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-  </head>
-  <body>
-    <div class="header-actions">
-      <button id="toggle-theme">
-        <i class="fa-solid fa-circle-half-stroke"></i> Cambiar Tema
-      </button>
-      <button onclick="window.print()">
-        <i class="fa-solid fa-file-pdf"></i> Descargar PDF
-      </button>
-    </div>
-
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>José María Chiquito García | Desarrollador Web Full-Stack</title>
+  <meta name="description" content="CV de José María Chiquito García, desarrollador web full-stack y estudiante de ITICS en el Tecnológico de Morelia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="José María Chiquito García | Desarrollador Web Full-Stack">
+  <meta property="og:description" content="Desarrollador web full-stack y estudiante de Ingeniería en TIC en el Tecnológico de Morelia. Proyectos con HTML, CSS, JavaScript, SQL y Firebase.">
+  <meta property="og:url" content="https://chemaacdc.github.io/mi-cv/">
+  <meta property="og:image" content="https://chemaacdc.github.io/mi-cv/assets/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="José María Chiquito García, Desarrollador Web Full-Stack">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/Icono.png">
+  <link rel="stylesheet" href="assets/styles/Styles.css">
+  <meta name="color-scheme" content="dark">
+</head>
+<body>
+  <div class="page">
     <header>
       <h1>José María Chiquito García</h1>
-      <h2>Desarrollador Web | Estudiante de ITICS</h2>
-      <p>
-        <i class="fa-solid fa-location-dot"></i> Morelia, Michoacán |
-        <a href="mailto:chiquitojosemari@gmail.com" id="correo-link">
-          <i class="fa-solid fa-envelope"></i> Enviar Correo
-        </a>
-        |
-        <a href="tel:+524431885208" id="telefono-link">
-          <i class="fa-solid fa-phone"></i> Llamar
-        </a>
-        |
-        <a href="https://github.com/ChemaAcDc" target="_blank">
-          <i class="fa-brands fa-github"></i> GitHub
-        </a>
-      </p>
+      <p class="rol">Desarrollador Web Full-Stack · Estudiante de Ingeniería en TIC</p>
+      <a class="descargar" href="assets/docs/CV-Jose-Maria-Chiquito-Garcia.pdf" download>Descargar PDF</a>
     </header>
 
-    <main>
-      <section>
-        <h3><i class="fa-solid fa-user-tie"></i> Perfil Profesional</h3>
-        <p>
-          Estudiante de Ingeniería en TIC en el Tecnológico de Morelia. Enfocado
-          en el desarrollo de soluciones funcionales como sistemas POS y paneles
-          administrativos, con experiencia en integración de bases de datos en
-          tiempo real.
-        </p>
-      </section>
-
-      <section>
-        <h3><i class="fa-solid fa-laptop-code"></i> Proyectos Destacados</h3>
+    <div class="layout">
+      <aside>
+      <section aria-labelledby="contacto">
+        <h3 id="contacto">Contacto</h3>
         <ul>
-          <li>
-            <strong>Angels Store (Admin & POS):</strong> Sistema integral con
-            Firebase Firestore, escaneo de códigos de barras y gestión de
-            inventario en tiempo real.
-          </li>
-          <li>
-            <strong>Prayse:</strong> Plataforma web orientada a la búsqueda del
-            primer empleo.
-          </li>
-          <li>
-            <strong>Seña Fácil:</strong> Proyecto de aplicación móvil para la
-            enseñanza de lengua de señas.
-          </li>
+          <li><strong>Ubicación:</strong> Morelia, Mich., México</li>
+          <li><strong>Correo:</strong> <a href="mailto:chiquitojosemari@gmail.com">chiquitojosemari@gmail.com</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jose-maria-chiquito/" target="_blank" rel="noopener">jose-maria-chiquito</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/ChemaAcDc" target="_blank" rel="noopener">ChemaAcDc</a></li>
         </ul>
       </section>
 
-      <section>
-        <h3><i class="fa-solid fa-gears"></i> Habilidades</h3>
+      <section aria-labelledby="habilidades">
+        <h3 id="habilidades">Habilidades técnicas</h3>
         <ul>
-          <li>
-            <strong>Técnicas:</strong> JavaScript (ES6+), Python, HTML5, CSS3,
-            SQL, Django, Flutter, Firebase, Git, Figma.
-          </li>
-          <li>
-            <strong>Blandas (Soft Skills):</strong> Resolución de problemas
-            complejos, comunicación efectiva con clientes, autogestión de
-            proyectos y trabajo en equipo.
-          </li>
+          <li><strong>Frontend:</strong> HTML, CSS, JavaScript, Figma</li>
+          <li><strong>Backend y bases de datos:</strong> Node.js, Python (Flask, Django), SQL, PostgreSQL, MySQL, Firebase (Authentication, Firestore), Stripe</li>
+          <li><strong>Herramientas:</strong> Git, GitHub</li>
+          <li><strong>Sistemas y redes:</strong> Linux (Ubuntu Server), VirtualBox, pfSense, enrutamiento, redes Wi-Fi</li>
         </ul>
       </section>
 
-      <section>
-        <h3><i class="fa-solid fa-graduation-cap"></i> Educación</h3>
+      <section aria-labelledby="certificaciones">
+        <h3 id="certificaciones">Certificaciones</h3>
         <ul>
-          <li>
-            <strong>Ingeniería en TIC:</strong> Tecnológico de Morelia (En
-            curso).
-          </li>
-          <li><strong>Técnico Físico-Matemático:</strong> CETIS No. 120.</li>
+          <li><strong>Propedéutico Inteligencia Artificial (INAR001-CPF)</strong><br>Tecnológico Nacional de México (MOOC) · enero 2026 · <a href="https://mooc.tecnm.mx/certificates/cb255439c4a84e759604534e0d0559d4" target="_blank" rel="noopener">Verificar</a></li>
+          <li><strong>Seguridad digital para tu día a día</strong> (8 h)<br>octubre 2025 <!-- agrega la institución que emitió el certificado --></li>
+          <li><strong>Computación básica</strong> (40 h)<br>ICATMI Morelia · agosto 2014</li>
         </ul>
       </section>
 
-      <div id="info-adicional" class="hidden">
-        <section>
-          <h3><i class="fa-solid fa-star"></i> Otros Intereses</h3>
-          <p>
-            Entusiasta de la cultura JDM, el rock (AC/DC, Starset) y los
-            videojuegos competitivos. Siempre buscando aprender nuevas
-            tecnologías de ciberseguridad y optimización web.
-          </p>
+      <section aria-labelledby="idiomas">
+        <h3 id="idiomas">Idiomas</h3>
+        <ul>
+          <li><strong>Inglés funcional</strong><br>Coordinación de Lenguas Extranjeras · graduado en diciembre de 2026</li>
+        </ul>
+      </section>
+      </aside>
+
+      <main>
+      <section aria-labelledby="perfil">
+        <h3 id="perfil">Perfil</h3>
+        <p>Desarrollador web con 3 años desarrollando proyectos en HTML, CSS, JavaScript y SQL, enfocado en aplicaciones para negocios: inventarios, puntos de venta y plataformas web. Estudiante de Ingeniería en Tecnologías de la Información y Comunicaciones en el Tecnológico de Morelia, con práctica en Linux, redes y bases de datos, e inglés funcional. Busco una posición de medio tiempo como desarrollador web junior.</p>
+      </section>
+
+      <section aria-labelledby="experiencia">
+          <h3 id="experiencia">Experiencia</h3>
+          <!-- AJUSTA: periodo en que trabajaste en Prayse (la constancia confirma 2023) -->
+          <p><strong>Desarrollador web (frontend)</strong> · Prayse <em>(proyecto académico, 2023)</em></p>
+          <ul>
+            <li>Plataforma web para facilitar la inserción laboral de jóvenes sin experiencia, que conecta a estudiantes y recién egresados con empresas que ofrecen una primera oportunidad.</li>
+            <li>Maqueté la interfaz desde cero a partir de un prototipo en Figma, con HTML5, CSS3 y JavaScript, en diseño responsivo.</li>
+            <li>Presenté el proyecto en InnovaTecNM 2023 (fase local, categoría Industrias Creativas), Instituto Tecnológico de Morelia.</li>
+            <li><a href="https://github.com/ChemaAcDc/prayse" target="_blank" rel="noopener">Ver repositorio en GitHub</a></li>
+          </ul>
         </section>
-      </div>
 
-      <button id="mostrar-ocultar">Ver más información</button>
-    </main>
+      <section aria-labelledby="proyectos">
+        <h3 id="proyectos">Proyectos</h3>
+        <ul>
+          <li><strong>Angels Store (inventario y punto de venta):</strong> sistema para una tienda de lencería, en dos aplicaciones. El <strong>panel de administración</strong> gestiona el inventario (altas, ediciones y bajas con imágenes y stock por talla), el historial de ventas, el reporte Z de cierre de caja y las alertas de bajo stock. El <strong>punto de venta</strong> permite escanear códigos de barras, armar el ticket en tiempo real y cobrar con Stripe. HTML, CSS, JavaScript, Firebase (Authentication y Firestore) y Stripe.<br>Código: <a href="https://github.com/ChemaAcDc/angels-store-admin" target="_blank" rel="noopener">panel de administración</a> · <a href="https://github.com/ChemaAcDc/angels-store-pos" target="_blank" rel="noopener">punto de venta</a></li>
+          <li><strong>Bitácora de taller:</strong> aplicación web para llevar el historial de movimientos de un taller mecánico: registro de vehículos y sus detalles, servicios realizados, fechas de ingreso y entrega, y control de pagos y adeudos. Node.js, SQL, PostgreSQL y Firebase.</li>
+          <li><strong>Práctica de redes (laboratorio, proyecto académico):</strong> en equipo, me encargué de la configuración de pfSense, el enrutamiento, las antenas y la red Wi-Fi del laboratorio.</li>
+        </ul>
+      </section>
 
-    <footer>
-      <p>© 2026 - José María Chiquito García</p>
-    </footer>
+      <section aria-labelledby="formacion">
+        <h3 id="formacion">Formación académica</h3>
+        <ul>
+          <li><strong>Ingeniería en Tecnologías de la Información y Comunicaciones (ITICS)</strong><br>Instituto Tecnológico de Morelia · en curso <!-- agrega año de egreso --></li>
+          <li><strong>Técnico físico-matemático</strong><br>CETIS No. 120, Morelia, Mich.</li>
+        </ul>
+      </section>
 
-    <script src="assets/scripts.js"></script>
-  </body>
+      <section id="info-adicional" aria-labelledby="adicional">
+        <h3 id="adicional">Información adicional</h3>
+        <ul>
+          <li>Disponibilidad de medio tiempo.</li>
+          <li>Disponibilidad para trasladarme a otros lugares.</li>
+        </ul>
+      </section>
+      </main>
+    </div>
+
+    <footer>© 2026 José María Chiquito García</footer>
+  </div>
+</body>
 </html>
